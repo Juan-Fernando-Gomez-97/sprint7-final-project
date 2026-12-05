@@ -28,3 +28,10 @@ Analizar el uso de servicios (llamadas y mensajes) de los clientes de ConnectaTe
 ## Requisitos
 - Python 3.9+
 - pandas, numpy, seaborn, matplotlib
+
+- # Guía de reproducción
+
+1. Instala las librerías: `pip install pandas numpy seaborn matplotlib`
+2. Descarga el repositorio o abre el notebook en Google Colab.
+3. Coloca `plans.csv`, `users_latam.csv` y `usage.csv` en la misma carpeta del notebook.
+4. Ejecuta las celdas en orden (`Kernel → Restart & Run All` en Jupyter o `Runtime → Run all` en Colab).
